@@ -10,7 +10,7 @@ export async function syncData() {
       return
     }
 
-    const response = await fetch("http://localhost:5000/sync/daily-scores", {
+    const response = await fetch("https://daily-puzzle-web-page.onrender.com/sync/daily-scores", {
       method: "POST",
       headers: {
         "Content-Type": "application/json"
